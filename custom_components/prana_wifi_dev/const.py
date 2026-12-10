@@ -1,6 +1,6 @@
 """Constants for the prana_wifi integration."""
 
-DOMAIN = "prana_wifi"
+DOMAIN = "prana_wifi_dev"
 API_BASE_URL = "https://iot.sensesaytech.com/api"
 
 PRESET_NIGHT = "night"

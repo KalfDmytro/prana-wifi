@@ -1,8 +1,8 @@
 """Tests for the display select support."""
 from unittest.mock import AsyncMock
 
-from custom_components.prana_wifi.api import PranaWifiClient
-from custom_components.prana_wifi.const import DISPLAY_MODES, STATE_DISPLAY_OFFSET
+from custom_components.prana_wifi_dev.api import PranaWifiClient
+from custom_components.prana_wifi_dev.const import DISPLAY_MODES, STATE_DISPLAY_OFFSET
 
 
 def _client() -> PranaWifiClient:
@@ -44,8 +44,8 @@ async def test_display_select_entity(hass):
 
     from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-    from custom_components.prana_wifi.api import PranaDevice
-    from custom_components.prana_wifi.const import DOMAIN
+    from custom_components.prana_wifi_dev.api import PranaDevice
+    from custom_components.prana_wifi_dev.const import DOMAIN
 
     state = bytearray(STATE_DISPLAY_OFFSET + 10)
     state[3] = 1
@@ -62,7 +62,7 @@ async def test_display_select_entity(hass):
 
     entry = MockConfigEntry(domain=DOMAIN, data={"username": "u", "password": "p"})
     entry.add_to_hass(hass)
-    with patch("custom_components.prana_wifi.PranaWifiClient", return_value=client):
+    with patch("custom_components.prana_wifi_dev.PranaWifiClient", return_value=client):
         assert await hass.config_entries.async_setup(entry.entry_id)
         await hass.async_block_till_done()
 

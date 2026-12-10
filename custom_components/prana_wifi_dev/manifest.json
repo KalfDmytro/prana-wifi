@@ -1,0 +1,12 @@
+{
+  "domain": "prana_wifi_dev",
+  "name": "Prana Wifi (dev)",
+  "codeowners": ["@boot-nyxpoint"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/KalfDmytro/prana-wifi",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/KalfDmytro/prana-wifi/issues",
+  "requirements": [],
+  "version": "2.0.4"
+}
